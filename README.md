@@ -4,7 +4,7 @@
 
 **The ultimate tool for crafting professional, ATS-friendly résumés.**
 
-[**🔴 LIVE DEMO: cv.doodax.com**](https://cv.doodax.com)
+[**🔴 LIVE DEMO:doodax.com**](https://doodax.com/tools/resume-builder/index.html)
 
 This project is a high-performance, single-page application (SPA) built to empower job seekers. It combines a sleek, immersive "Nebula" interface with powerful resume generation capabilities. Users can input their professional details, visualize changes in real-time, and export a perfectly formatted PDF.
 
